@@ -1,10 +1,11 @@
 {
-  "generated_at": "2026-11-28T04:17:18.033499Z",
+  "generated_at": "2026-11-28T13:28:21.943624Z",
   "sources": [
     {
       "name": "Daily Faceoff Fantasy",
-      "ok": true,
-      "items": 3
+      "ok": false,
+      "items": 0,
+      "error": "HTTPError"
     },
     {
       "name": "r/fantasyhockey",
@@ -13,24 +14,5 @@
       "error": "HTTPError"
     }
   ],
-  "items": [
-    {
-      "source": "Daily Faceoff Fantasy",
-      "title": "Would Simon Edvinsson be open to a one-year contract? Edvinsson must sign an NHL contract by the end of December 1 to be eligible to play this season.",
-      "url": "https://www.dailyfaceoff.com/news/would-simon-edvinsson-sign-one-year-contract-detroit-red-wings-rfa-nhl-news",
-      "published": ""
-    },
-    {
-      "source": "Daily Faceoff Fantasy",
-      "title": "NHL Best Bets, Predictions, Picks, Odds for Wednesday, November 25",
-      "url": "https://www.dailyfaceoff.com/news/nhl-best-bets-predictions-picks-odds-for-wednesday-november-25",
-      "published": ""
-    },
-    {
-      "source": "Daily Faceoff Fantasy",
-      "title": "Vegas Golden Knights vs Edmonton Oilers NHL Prediction, Pick, Odds, November 24",
-      "url": "https://www.dailyfaceoff.com/news/vegas-golden-knights-vs-edmonton-oilers-nhl-prediction-pick-odds-november-24",
-      "published": ""
-    }
-  ]
+  "items": []
 }
