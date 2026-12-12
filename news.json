@@ -1,10 +1,11 @@
 {
-  "generated_at": "2026-12-11T09:23:02.330670Z",
+  "generated_at": "2026-12-12T02:45:17.575923Z",
   "sources": [
     {
       "name": "Daily Faceoff Fantasy",
-      "ok": true,
-      "items": 3
+      "ok": false,
+      "items": 0,
+      "error": "HTTPError"
     },
     {
       "name": "r/fantasyhockey",
@@ -13,24 +14,5 @@
       "error": "HTTPError"
     }
   ],
-  "items": [
-    {
-      "source": "Daily Faceoff Fantasy",
-      "title": "Matt Larkin’s rest-of-season fantasy hockey top 300 player rankings for 2026-27 Updating our player valuations to help you with your Trade Deadline and stretch drive.",
-      "url": "https://www.dailyfaceoff.com/news/fantasy-hockey-matt-larkin-top-300-player-rankings-rest-of-season-2026-27-list",
-      "published": "2026-12-10T14:00:00Z"
-    },
-    {
-      "source": "Daily Faceoff Fantasy",
-      "title": "Fantasy Hockey: Evaluating the 10 Most-Traded Players on Yahoo",
-      "url": "https://www.dailyfaceoff.com/news/fantasy-hockey-evaluating-the-10-most-traded-players-on-yahoo",
-      "published": "2026-12-10T13:22:45Z"
-    },
-    {
-      "source": "Daily Faceoff Fantasy",
-      "title": "What We Learned in Week 10 of Fantasy Hockey",
-      "url": "https://www.dailyfaceoff.com/news/what-we-learned-in-week-10-of-fantasy-hockey",
-      "published": ""
-    }
-  ]
+  "items": []
 }
