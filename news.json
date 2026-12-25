@@ -1,10 +1,11 @@
 {
-  "generated_at": "2026-12-25T16:46:07.382865Z",
+  "generated_at": "2026-12-25T21:52:49.015159Z",
   "sources": [
     {
       "name": "Daily Faceoff Fantasy",
-      "ok": true,
-      "items": 3
+      "ok": false,
+      "items": 0,
+      "error": "HTTPError"
     },
     {
       "name": "r/fantasyhockey",
@@ -13,24 +14,5 @@
       "error": "HTTPError"
     }
   ],
-  "items": [
-    {
-      "source": "Daily Faceoff Fantasy",
-      "title": "The NHL Matchup Report: DFS & Player Prop Analysis (December 20) Welcome to The NHL Matchup Report, a game-by-game breakdown of the NHL slate designed to identify the best offensive environments,...",
-      "url": "https://www.dailyfaceoff.com/news/323747-2",
-      "published": ""
-    },
-    {
-      "source": "Daily Faceoff Fantasy",
-      "title": "The NHL Matchup Report: DFS & Player Prop Analysis (December 19)",
-      "url": "https://www.dailyfaceoff.com/news/the-nhl-matchup-report-dfs-player-prop-analysis-december-19",
-      "published": ""
-    },
-    {
-      "source": "Daily Faceoff Fantasy",
-      "title": "What We Learned in Week 12 of Fantasy Hockey",
-      "url": "https://www.dailyfaceoff.com/news/what-we-learned-in-week-12-of-fantasy-hockey",
-      "published": ""
-    }
-  ]
+  "items": []
 }
