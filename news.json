@@ -1,10 +1,11 @@
 {
-  "generated_at": "2026-12-29T09:57:44.262195Z",
+  "generated_at": "2026-12-29T17:52:08.087980Z",
   "sources": [
     {
       "name": "Daily Faceoff Fantasy",
-      "ok": true,
-      "items": 3
+      "ok": false,
+      "items": 0,
+      "error": "HTTPError"
     },
     {
       "name": "r/fantasyhockey",
@@ -13,24 +14,5 @@
       "error": "HTTPError"
     }
   ],
-  "items": [
-    {
-      "source": "Daily Faceoff Fantasy",
-      "title": "The NHL Matchup Report: DFS & Player Prop Analysis (December 28) Welcome to The NHL Matchup Report, a game-by-game breakdown of the NHL slate designed to identify the best offensive environments,...",
-      "url": "https://www.dailyfaceoff.com/news/the-nhl-matchup-report-dfs-player-prop-analysis-december-28",
-      "published": "2026-12-28T23:13:29Z"
-    },
-    {
-      "source": "Daily Faceoff Fantasy",
-      "title": "What We Learned in Week 13 of Fantasy Hockey",
-      "url": "https://www.dailyfaceoff.com/news/what-we-learned-in-week-13-of-fantasy-hockey",
-      "published": "2026-12-28T18:11:46Z"
-    },
-    {
-      "source": "Daily Faceoff Fantasy",
-      "title": "Fantasy Hockey 2026-27: Weekly Strength of Schedule and Streaming Targets — Week 14",
-      "url": "https://www.dailyfaceoff.com/news/fantasy-hockey-2026-27-weekly-strength-of-schedule-and-streaming-targets-week-14",
-      "published": ""
-    }
-  ]
+  "items": []
 }
