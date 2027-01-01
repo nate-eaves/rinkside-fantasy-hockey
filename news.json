@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:59:29.350243Z",
+  "generated_at": "2027-01-01T23:28:51.250848Z",
   "sources": [
     {
       "name": "Daily Faceoff Fantasy",
@@ -16,7 +16,13 @@
   "items": [
     {
       "source": "Daily Faceoff Fantasy",
-      "title": "The NHL Matchup Report: DFS & Player Prop Analysis (December 30) Welcome to The NHL Matchup Report, a game-by-game breakdown of the NHL slate designed to identify the best offensive environments,...",
+      "title": "The NHL Matchup Report: DFS & Player Prop Analysis (January 1) Welcome to the first edition of The NHL Matchup Report in 2027, a game-by-game breakdown of the NHL slate designed...",
+      "url": "https://www.dailyfaceoff.com/news/the-nhl-matchup-report-dfs-player-prop-analysis-january-1",
+      "published": "2027-01-01T19:16:22Z"
+    },
+    {
+      "source": "Daily Faceoff Fantasy",
+      "title": "The NHL Matchup Report: DFS & Player Prop Analysis (December 30)",
       "url": "https://www.dailyfaceoff.com/news/the-nhl-matchup-report-dfs-player-prop-analysis-december-30",
       "published": ""
     },
@@ -24,12 +30,6 @@
       "source": "Daily Faceoff Fantasy",
       "title": "The NHL Matchup Report: DFS & Player Prop Analysis (December 29)",
       "url": "https://www.dailyfaceoff.com/news/the-nhl-matchup-report-dfs-player-prop-analysis-december-29",
-      "published": ""
-    },
-    {
-      "source": "Daily Faceoff Fantasy",
-      "title": "The NHL Matchup Report: DFS & Player Prop Analysis (December 28)",
-      "url": "https://www.dailyfaceoff.com/news/the-nhl-matchup-report-dfs-player-prop-analysis-december-28",
       "published": ""
     }
   ]
